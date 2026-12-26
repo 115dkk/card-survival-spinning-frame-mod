@@ -1,0 +1,64 @@
+SpinningFrame_CardName,Great Spinning Frame
+SpinningFrame_CardDescription,A large wheel with several spindles and a loom. Load it with fibers to make cord, yarn or cloth.
+AnimalDrive_CardName,Animal Gin
+AnimalDrive_CardDescription,A tethered animal walks in circles to turn the spinning frame. It eats and drinks from the trough even when the gin is off.
+WaterDrive_CardName,Water Wheel
+WaterDrive_CardDescription,Water from a reservoir outside the house turns the spinning frame. The wheel drains the reservoir while it runs.
+Bp_SpinningFrame_CardName,Great Spinning Frame
+Bp_SpinningFrame_CardDescription,A large wheel with several spindles and a loom. Load it with fibers to make cord, yarn or cloth.
+Bp_SpinningFrame_Unlock,Requires a higher Tailoring skill
+Bp_SpinningFrame_Log,I built a great spinning frame. No more fiddling with a spindle.
+Imp_AnimalDrive_CardName,Animal Gin
+Imp_AnimalDrive_CardDescription,Tether a goat or a boar to turn the spinning frame. Cannot be built alongside a water wheel.
+Imp_AnimalDrive_Unlock,Requires a Great Spinning Frame and a higher Woodworking skill
+Imp_AnimalDrive_Log,I built an animal gin.
+Imp_WaterDrive_CardName,Water Wheel
+Imp_WaterDrive_CardDescription,Requires a reservoir outside the house. Cannot be built alongside an animal gin.
+Imp_WaterDrive_Unlock,Requires a Great Spinning Frame and a higher Woodworking skill
+Imp_WaterDrive_Log,I built a water wheel.
+SF_Fodder,Fodder
+SF_Water,Water
+SF_Feed,Add fodder
+SF_FillWater,Add water
+SF_FodderFull,The feed trough is full.
+SF_WaterFull,The water trough is full.
+SF_Select_CordFiber,To cord
+SF_Select_YarnFiber,To yarn
+SF_Select_ClothSmall,To small cloth
+SF_Select_Cloth,To cloth
+SF_Select_ClothLarge,To large cloth
+SF_Manual,Turn by hand
+SF_Dismantle,Dismantle
+SF_On,Turn on
+SF_Off,Turn off
+SF_Remove,Tear down
+SF_Title,{0} <nobr>({1})</nobr>
+SF_Output,With {0} fibers I can make {1} × {2}.
+SF_Minimum,I need at least 15 fibers to start the frame.
+SF_OffState,Off
+SF_Running,Running
+SF_Stopped,Stopped
+SF_NoFrame,There is no spinning frame here.
+SF_NoAnimal,There is no animal tethered to the gin.
+SF_Tired,The animal is exhausted. It needs food and water.
+SF_NoReservoir,There is no reservoir outside. I need to build one in the same area as the house.
+SF_NotEnoughWater,There isn't enough water in the reservoir.
+SF_WaterLeft,There is {0} water left in the reservoir.
+SF_Working,The animal is turning the spinning frame.
+SF_Ready,The animal is ready to work.
+FiberCrusher_CardName,Fiber Brake
+FiberCrusher_CardDescription,Crushes snake grass or coconut husks into fibers. Holds up to 10 at a time.
+Bp_FiberCrusher_CardName,Fiber Brake
+Bp_FiberCrusher_CardDescription,Crushes snake grass or coconut husks into fibers. Holds up to 10 at a time.
+Bp_FiberCrusher_Unlock,Requires a higher Tailoring skill
+Bp_FiberCrusher_Log,I built a fiber brake.
+SF_Extract,Crush into fibers
+SF_CrusherEmpty,It holds up to 10 at a time.
+SF_CrusherLoad,{0} loaded. This will yield {1} fibers.
+SpinningFrame_empty,It's empty.
+SpinningFrame_few,There is clearly not enough thread.
+SpinningFrame_yarn,The fibers are loaded. I can turn the wheel to spin thread.
+SpinningFrame_cloth,The thread is loaded. I can turn the wheel to make cloth.
+SF_Few,I need at least 15 fibers to start the frame. There are {0} in it now.
+FiberCrusher_empty,It's empty. I can put snake grass or coconut husks in it.
+FiberCrusher_loaded,It's loaded. Let's crush it into fibers.

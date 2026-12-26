@@ -1,0 +1,64 @@
+SpinningFrame_CardName,대방차
+SpinningFrame_CardDescription,물렛가락 여러 개와 베틀을 한 틀에 엮은 큰 물레. 섬유를 넣고 돌리면 끈이나 실, 천이 나온다.
+AnimalDrive_CardName,연자방아
+AnimalDrive_CardDescription,가축이 돌면서 대방차를 돌린다. 여물과 물을 채워 두면 스스로 먹는다.
+WaterDrive_CardName,물레바퀴
+WaterDrive_CardDescription,집 밖 집수지의 물을 흘려 대방차를 돌린다. 켜 두면 물이 계속 줄어든다.
+Bp_SpinningFrame_CardName,대방차
+Bp_SpinningFrame_CardDescription,물렛가락 여러 개와 베틀을 한 틀에 엮은 큰 물레. 섬유를 넣고 돌리면 끈이나 실, 천이 나온다.
+Bp_SpinningFrame_Unlock,더 높은 재단 기술 필요
+Bp_SpinningFrame_Log,대방차를 만들었다. 이제 물렛가락을 붙들고 있지 않아도 된다.
+Imp_AnimalDrive_CardName,연자방아
+Imp_AnimalDrive_CardDescription,염소나 멧돼지를 매어 대방차를 돌릴 수 있다. 물레바퀴와 함께 쓸 수 없다.
+Imp_AnimalDrive_Unlock,대방차와 더 높은 목공 기술 필요
+Imp_AnimalDrive_Log,연자방아를 만들었다.
+Imp_WaterDrive_CardName,물레바퀴
+Imp_WaterDrive_CardDescription,집 밖에 집수지가 있어야 지을 수 있다. 연자방아와 함께 쓸 수 없다.
+Imp_WaterDrive_Unlock,대방차와 더 높은 목공 기술 필요
+Imp_WaterDrive_Log,물레바퀴를 만들었다.
+SF_Fodder,여물
+SF_Water,물
+SF_Feed,여물 채우기
+SF_FillWater,물 채우기
+SF_FodderFull,여물이 가득하다.
+SF_WaterFull,물이 가득하다.
+SF_Select_CordFiber,노끈으로
+SF_Select_YarnFiber,뜨개실로
+SF_Select_ClothSmall,작은 천으로
+SF_Select_Cloth,천으로
+SF_Select_ClothLarge,큰 천으로
+SF_Manual,직접 돌리기
+SF_Dismantle,분해하기
+SF_On,켜기
+SF_Off,끄기
+SF_Remove,철거하기
+SF_Title,{0} <nobr>({1})</nobr>
+SF_Output,섬유 {0}개로 {1} {2}개를 뽑을 수 있다.
+SF_Minimum,섬유를 15개 이상 넣어야 돌릴 수 있다.
+SF_OffState,꺼짐
+SF_Running,도는 중
+SF_Stopped,멈춤
+SF_NoFrame,대방차가 없다.
+SF_NoAnimal,매어 둔 가축이 없다.
+SF_Tired,가축이 지쳤다. 먹이와 물을 줘야 한다.
+SF_NoReservoir,집 밖에 집수지가 없다. 집과 같은 지역에 집수지를 지어야 한다.
+SF_NotEnoughWater,집수지에 물이 모자란다.
+SF_WaterLeft,집수지에 물이 {0} 남았다.
+SF_Working,가축이 대방차를 돌리고 있다.
+SF_Ready,가축이 일할 준비가 됐다.
+FiberCrusher_CardName,섬유 분쇄기
+FiberCrusher_CardDescription,뱀풀이나 코코넛 껍질을 한꺼번에 분쇄해 섬유를 얻는다. 한 번에 10개까지 넣을 수 있다.
+Bp_FiberCrusher_CardName,섬유 분쇄기
+Bp_FiberCrusher_CardDescription,뱀풀이나 코코넛 껍질을 한꺼번에 분쇄해 섬유를 얻는다. 한 번에 10개까지 넣을 수 있다.
+Bp_FiberCrusher_Unlock,더 높은 재단 기술 필요
+Bp_FiberCrusher_Log,섬유 분쇄기를 만들었다.
+SF_Extract,섬유로 분쇄하기
+SF_CrusherEmpty,한 번에 10개까지 넣을 수 있다.
+SF_CrusherLoad,{0}개를 넣었다. 섬유 {1}개가 나온다.
+SpinningFrame_empty,텅 비어 있다.
+SpinningFrame_few,실이 모자란 것이 분명하다.
+SpinningFrame_yarn,섬유를 채웠다. 바퀴를 돌려 실을 뽑을 수 있다.
+SpinningFrame_cloth,실을 채웠다. 바퀴를 돌려 천을 뽑을 수 있다.
+SF_Few,섬유를 15개 이상 넣어야 돌릴 수 있다. 지금은 {0}개다.
+FiberCrusher_empty,텅 비어 있다. 뱀풀이나 코코넛 껍질을 넣을 수 있다.
+FiberCrusher_loaded,재료를 끼웠다. 이제 섬유로 분쇄해보자.
